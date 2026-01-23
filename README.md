@@ -1,5 +1,5 @@
 ## Hi there, this is Pandimurugan 👋
-### I'm a software analyst specialised in DevOps and vibe code a lot...
+### I'm a software analyst specialised in DevOps...
 
 <!--
 **Pandimurugan12/pandimurugan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
